@@ -1,0 +1,135 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #fdfdfd);
+  margin: 0;
+  color: #1f3344;
+}
+
+header {
+  background: linear-gradient(90deg, #297fb8, #47a6e0);
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+main {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.6rem;
+  margin-bottom: 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+  color: #275a8e;
+  border-bottom: 2px solid #b0d0f3;
+  padding-bottom: 0.3em;
+}
+
+img {
+  width: 100%;
+  border-radius: 0.8em;
+  margin: 1em 0;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #ffd600;
+  color: #234;
+  font-weight: 600;
+  padding: 0.7em 1.4em;
+  border: none;
+  border-radius: 0.6em;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #ffb300;
+  transform: scale(1.05);
+}
+
+/* Modal styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 2em;
+  border-radius: 1em;
+  max-width: 450px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+}
+
+.close {
+  color: #e33;
+  font-size: 1.8em;
+  font-weight: bold;
+  position: absolute;
+  right: 15px;
+  top: 8px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1.3em 0;
+  font-size: 0.9rem;
+  color: #4a7;
+  background: #f1faff;
+}
+
+/* Fade-in animation */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.8rem; }
+  main { padding: 1rem; }
+  .card { padding: 1rem; }
+}

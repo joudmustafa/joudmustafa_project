@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neuroglia Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 Neuroglia Explorer</h1>
+    <p>Explore glial cell types, their structures, and fascinating analogies!</p>
+  </header>
+
+  <main>
+    <section class="card fade">
+      <h2>Glial Cell Types</h2>
+      <img src="images/img_glial_cell_types.png" alt="Glial Cell Types Diagram">
+    </section>
+
+    <section class="card fade">
+      <h2>Microglia Structure & Function</h2>
+      <img id="microglia-img" src="images/img_microglia_structure_function.png" alt="Microglia Model">
+      <button onclick="showMicrogliaInfo()">Learn More about Microglia</button>
+    </section>
+
+    <section class="card fade">
+      <h2>Cell Body (Soma) Examples</h2>
+      <img src="images/img_cell_body_examples.png" alt="Cell Body Examples">
+    </section>
+
+    <section class="card fade">
+      <h2>Glial Cell Comparison Chart</h2>
+      <img src="images/img_glial_cell_comparison_chart.png" alt="Glial Cell Comparison">
+    </section>
+
+    <section class="card fade">
+      <h2>Astrocyte Analogy: The Cactus</h2>
+      <img id="astrocyte-cactus" src="images/img_astrocyte_analogy_cactus.png" alt="Astrocyte Cactus Analogy">
+      <button onclick="showAstrocyteInfo()">Explore Analogy</button>
+    </section>
+
+    <!-- Modal -->
+    <div id="popup-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h2 id="popup-title"></h2>
+        <p id="popup-desc"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Images: Educational neuroscience diagrams | Project by <strong>joudmustafa</strong></p>
+  </footer>
+
+  <script src="scr.js"></script>
+</body>
+</html>
